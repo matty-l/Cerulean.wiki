@@ -1,0 +1,1 @@
+There is significant work done in (1) the field of model reconstruction and (2) the field of machine learning using neural networks. There is even some overlap in this field, though none, that I know of, that uses the methods described here.
