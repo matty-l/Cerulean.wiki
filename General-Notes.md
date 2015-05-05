@@ -1,5 +1,3 @@
-General Notes
-
 I developed an MLP and a convolutional network [1] for this project; I hope to move the reconstruction step to a convolutional net, since they tend to handle spatial invariances better (which is exactly what I need). Right now, my net is fairly slow, performing about 20% slower on standard data sets (e.g., mint_38) than my favorite professional open-source package, the Deep Learning Toolbox (referenced below). I have moved the most complex parts to C in an attempt to levy this burden, but a lot of work is yet to be done. It's built in numpy, and features a mix of object oriented design, where useful, and a general structuring as a library. I was influenced by [2], which is a pretty great matlab implementation. 
 
 Since the quality of the reconstruction is coupled with the quality of the training, getting good network performance was very important. When well trained, I could get under .1 percent misclassification, though my sets tend to be pretty particular (on canonical image classification sets, I have to work pretty hard to get below 1% misclassification). 
