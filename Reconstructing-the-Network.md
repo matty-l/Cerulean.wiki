@@ -1,3 +1,1 @@
-The reconstruction technique was developed by [5], particularly Carl Wellington and Carlos Vallespi, as a metric for neural network performance. To simplify the explanation, suppose a 3-layer network, A, mapping from X to Y through V. We train B to recognize X from V. We then take the weights  from B, and the initial weights from A, and merge them into a network C, which maps from A to A. This step is obviously very important.
-
-To de-noise this reconstruction, we can employ several techniques. Some of them are as simple as improving the neural network training performance, as discussed above. I could also try and down-sample the reconstruction output, or eliminate noise based on Euclidean distance from the mean energy of the image. I haven't really experimented heavily with these ideas
+ 
